@@ -1,4 +1,6 @@
-# Si420
+# WhoPickedMeUp
+
+**Who Picked Me Up? Bounded Pickup-to-Unlock Verification for Smartphones Using Behavioral Biometrics**
 
 Python source code for training and evaluating Siamese networks.
 
